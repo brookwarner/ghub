@@ -47,6 +47,8 @@
     "officeparser": {
       "pdfjs-dist": "5.5.207"
     },
-    "google-auth-library": "$google-auth-library"
+    "google-auth-library": "$google-auth-library",
+    "glob": "14.0.9",
+    "minimatch": "11.0.13"
   }
 }
